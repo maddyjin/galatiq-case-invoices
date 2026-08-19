@@ -1,0 +1,21 @@
+# Orchestration
+langgraph>=1.2
+langchain-core>=1.5
+
+# Reasoning engines. Anthropic natively; openai covers every OpenAI-compatible
+# endpoint (Ollama, xAI Grok, Groq, Gemini) through one adapter.
+anthropic>=0.121
+openai>=1.60
+
+# Data contracts
+pydantic>=2.13
+
+# Document readers
+pdfplumber>=0.11
+pymupdf>=1.28
+
+# CLI presentation
+rich>=14.0
+
+# Tests
+pytest>=8.0
